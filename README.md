@@ -39,7 +39,7 @@ GPU backends require corresponding support in both ThorVG and ThorVG Toolkit.
 | --- | --- |
 | Fire, particles, and explosions | `fire`, `dust`, `fireworks`, `explosion` |
 | Lighting and neon | `light`, `lightning`, `neonsign` |
-| Painting and illustration | `painting`, `vangogh` |
+| Painting and illustration | `vangogh` |
 | Motion and deformation | `hair`, `waterpot`, `deformation` |
 
 ## Authors

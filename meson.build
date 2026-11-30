@@ -23,6 +23,4 @@ executable('light', 'src/light.cpp', dependencies : toolkit_dep)
 
 executable('hair', 'src/hair.cpp', dependencies : toolkit_dep)
 
-executable('painting', 'src/painting.cpp', dependencies : toolkit_dep)
-
 executable('deformation', 'src/deformation.cpp', dependencies : toolkit_dep)
